@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio - Nguyen Duc Dung</title>
+
+    ```
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- AOS Animation -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    ```
+  </head>
+
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbar"
+    data-bs-offset="70"
+    tabindex="0"
+  >
+    <!-- ===== Navbar ===== -->
+    <nav
+      id="navbar"
+      class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm"
+      data-aos="fade-down"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Duc Dung</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    ```
+    <!-- ===== About Section ===== -->
+    <section id="about" class="py-5 text-center bg-light hero-section">
+      <div class="container mt-5 pt-5" data-aos="zoom-in">
+        <img
+          src="assets/images/avatar.jpg"
+          alt="Avatar"
+          class="rounded-circle mb-3 avatar-hover"
+          width="150"
+        />
+        <h1 class="fw-bold">
+          Xin chào, tôi là <span class="text-primary">Nguyen Duc Dung</span>
+        </h1>
+        <h4 id="typewriter" class="text-secondary"></h4>
+        <p class="mt-3 px-3">
+          Tôi là một <b>Front-End Developer</b> đam mê sáng tạo giao diện web
+          tinh tế và hiện đại. Tôi chú trọng vào trải nghiệm người dùng, hiệu
+          năng và thẩm mỹ, đồng thời luôn học hỏi công nghệ mới để phát triển
+          bản thân. Ngoài ra, tôi còn yêu thích thiết kế UI/UX và lập trình các
+          hiệu ứng trực quan.
+        </p>
+        <div class="mt-3">
+          <a
+            href="https://github.com/Dungndph20697"
+            target="_blank"
+            class="btn btn-outline-dark btn-sm mx-1"
+          >
+            <i class="bi bi-github"></i> GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/dung-nguyen-duc-76a253297/"
+            target="_blank"
+            class="btn btn-outline-dark btn-sm mx-1"
+          >
+            <i class="bi bi-linkedin"></i> LinkedIn
+          </a>
+          <a
+            href="https://www.facebook.com/dung.duc.2204/"
+            target="_blank"
+            class="btn btn-outline-dark btn-sm mx-1"
+          >
+            <i class="bi bi-facebook"></i> Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section id="skills" class="py-5 text-center bg-white">
+      <div class="container" data-aos="fade-up">
+        <h2 class="fw-bold mb-5">Kỹ năng chuyên môn</h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="zoom-in">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-code-slash text-danger display-4 mb-3"></i>
+              <h5 class="fw-bold">HTML5</h5>
+              <p class="text-muted">
+                Xây dựng cấu trúc website chuẩn SEO, semantic, tối ưu hiệu năng.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-danger" style="width: 95%">95%</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-palette text-primary display-4 mb-3"></i>
+              <h5 class="fw-bold">CSS3 & Bootstrap</h5>
+              <p class="text-muted">
+                Thiết kế giao diện hiện đại, responsive, sử dụng animation và
+                grid system.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-primary" style="width: 90%">
+                  90%
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-lightning-charge text-warning display-4 mb-3"></i>
+              <h5 class="fw-bold">JavaScript (ES6+)</h5>
+              <p class="text-muted">
+                Tương tác động, DOM manipulation, API fetch, và xử lý logic nâng
+                cao.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-warning" style="width: 85%">
+                  85%
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-diagram-3 text-info display-4 mb-3"></i>
+              <h5 class="fw-bold">ReactJS</h5>
+              <p class="text-muted">
+                Xây dựng SPA với component, hook, state management và router.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-info" style="width: 80%">80%</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-hdd-network text-success display-4 mb-3"></i>
+              <h5 class="fw-bold">Node.js & Express</h5>
+              <p class="text-muted">
+                Phát triển backend REST API, xử lý dữ liệu và kết nối cơ sở dữ
+                liệu.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-success" style="width: 70%">
+                  70%
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+            <div class="card shadow-sm border-0 skill-card p-4 h-100">
+              <i class="bi bi-git text-danger display-4 mb-3"></i>
+              <h5 class="fw-bold">Git & GitHub</h5>
+              <p class="text-muted">
+                Quản lý mã nguồn, làm việc nhóm, version control và CI/CD cơ
+                bản.
+              </p>
+              <div class="progress">
+                <div class="progress-bar bg-danger" style="width: 85%">85%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section id="projects" class="py-5 bg-light text-center">
+      <div class="container">
+        <h2 class="fw-bold mb-4" data-aos="fade-up">Dự án</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-4" data-aos="fade-right">
+            <div class="card project-card shadow-sm h-100">
+              <img
+                src="assets/images/project1.jpg"
+                class="card-img-top"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Website bán hàng</h5>
+                <p class="card-text">
+                  Giao diện responsive với giỏ hàng JS thuần.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in">
+            <div class="card project-card shadow-sm h-100">
+              <img
+                src="assets/images/project2.jpg"
+                class="card-img-top"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Portfolio cá nhân</h5>
+                <p class="card-text">
+                  Trang giới thiệu với hiệu ứng gõ chữ và scroll mượt.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-left">
+            <div class="card project-card shadow-sm h-100">
+              <img
+                src="assets/images/project3.jpg"
+                class="card-img-top"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Blog cá nhân</h5>
+                <p class="card-text">
+                  Giao diện blog hiện đại, hỗ trợ dark mode và JSON bài viết.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="py-5 bg-gradient">
+      <div class="container" data-aos="zoom-in">
+        <h2 class="text-center mb-5 fw-bold text-light">Liên hệ</h2>
+        <div class="row g-5">
+          <div class="col-md-5">
+            <div class="p-4 bg-white shadow rounded-3 contact-box">
+              <h5 class="fw-bold mb-3">Thông tin của tôi</h5>
+              <p>
+                <i class="bi bi-person-fill text-primary"></i>
+                <b>Nguyễn Đức Dũng</b>
+              </p>
+              <p>
+                <i class="bi bi-envelope-fill text-primary"></i>
+                dung.nguyen@example.com
+              </p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 0901 234 567
+              </p>
+              <p>
+                <i class="bi bi-geo-alt-fill text-primary"></i> Quận 1, TP. Hồ
+                Chí Minh
+              </p>
+              <div class="mt-4">
+                <a
+                  href="https://github.com/Dungndph20697"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-sm mx-1"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/dung-nguyen-duc-76a253297/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-sm mx-1"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a
+                  href="https://www.facebook.com/dung.duc.2204/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-sm mx-1"
+                >
+                  <i class="bi bi-facebook"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-7">
+            <div class="p-4 bg-white shadow rounded-3 contact-box">
+              <h5 class="fw-bold mb-3">Gửi tin nhắn</h5>
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="name" class="form-label">Họ và tên</label>
+                  <input type="text" class="form-control" id="name" required />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Nội dung</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary px-4">Gửi</button>
+              </form>
+              <div id="successMsg" class="alert alert-success mt-3 d-none">
+                Cảm ơn bạn! Tin nhắn đã được gửi thành công.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-light py-3 text-center">
+      <p class="mb-0">© 2025 Duc Dung. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>
